@@ -1,1 +1,75 @@
-<p align="center"> &nbsp;&nbsp;<img src="https://i.ibb.co/M2t7s5N/particles-header.gif" width="100%" /> </p> <p align="center"> &nbsp;&nbsp;<img src="https://readme-typing-svg.herokuapp.com?size=32&duration=3000&color=e66902&center=true&vCenter=true&width=1000&lines=Abdelrahman+Noyer;Full-Stack+Developer;System+Architect;Multitenant+SaaS+Expert;12+Systems+%7C+3+Mobile+Apps+%7C+30+Websites" /> </p> --- # 🌐 About Me Experienced **Full-Stack Developer** specialized in building scalable systems, multitenant SaaS platforms, mobile applications, and enterprise solutions.Delivered **12 full systems**, **3 mobile apps**, and **30+ professional websites**. Integrations: Payment Gateways, WhatsApp API, MailTrap, SMTP & more. --- # 🧠 Animated Skill Bars ![HTML](https://img.shields.io/badge/HTML-95%25-00E8FF?style=for-the-badge) ![CSS](https://img.shields.io/badge/CSS-90%25-FF00FF?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-85%25-FFA500?style=for-the-badge) ![PHP](https://img.shields.io/badge/PHP-90%25-7377AD?style=for-the-badge) ![Laravel](https://img.shields.io/badge/Laravel-92%25-E6362C?style=for-the-badge) ![React](https://img.shields.io/badge/React-88%25-00C9FF?style=for-the-badge) ![NodeJS](https://img.shields.io/badge/NodeJS-87%25-4CAF50?style=for-the-badge) ![Flutter](https://img.shields.io/badge/Flutter-80%25-027DFD?style=for-the-badge) --- # 🔥 GitHub Streak Flames <p align="center"> &nbsp;&nbsp;<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" /> </p> --- # 💎 Glassmorphism Featured Projects <div align="center"> &nbsp;&nbsp;<img src="https://img.shields.io/badge/ERP_System-Glass-00E8FF?style=for-the-badge&logo=windows&logoColor=white" /> &nbsp;&nbsp;<img src="https://img.shields.io/badge/LMS_Platform-Glass-FF00FF?style=for-the-badge&logo=googleclassroom&logoColor=white" /> &nbsp;&nbsp;<img src="https://img.shields.io/badge/CRM_System-Glass-00FFA2?style=for-the-badge&logo=react&logoColor=white" /> &nbsp;&nbsp;<img src="https://img.shields.io/badge/POS_System-Glass-FFA500?style=for-the-badge&logo=shopify&logoColor=white" /> </div> --- # 🎨 Animated Icons <p align="center"> &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50" /> &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="50" /> &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50" /> &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="50" /> &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" /> </p> --- # 🏆 Projects Overview - 🔧 **12 Completed Systems** (ERP, CRM, POS, LMS, SaaS) - 📱 **3 Mobile Apps** (Flutter) - 🌐 **30+ Websites** - 💳 **Payment Integrations** (Paymob, PayPal, Stripe…) - 🔌 **WhatsApp API** - 📩 **MailTrap + SMTP** - 🛠️ Advanced API Architecture - 🏗️ Clean, scalable system design --- # 🌀 Premium Highlight (Glass Effect + Gradient Border) <div style=" &nbsp;&nbsp;border: 3px solid; &nbsp;&nbsp;border-image-slice: 1; &nbsp;&nbsp;border-width: 3px; &nbsp;&nbsp;border-image-source: linear-gradient(45deg, #00E8FF, #FF00FF, #00FFA2); &nbsp;&nbsp;padding: 20px; &nbsp;&nbsp;border-radius: 20px; &nbsp;&nbsp;backdrop-filter: blur(12px); "> &nbsp;&nbsp;<h2 align="center">🚀 Multitenant SaaS Architect</h2> &nbsp;&nbsp;<p align="center">Expert at designing isolated, scalable tenant-based systems for large-scale production.</p> </div> --- # 📊 GitHub Stats (Glow Style) <p align="center"> &nbsp;&nbsp;<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=eanoyer&show_icons=true&theme=react&title_color=e66902&icon_color=FF00FF" /> &nbsp;&nbsp;<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=eanoyer&theme=react" /> </p> --- # 📫 Contact Me - 📧 Email: e.anoyer@gmail.com - 💼 LinkedIn: https://www.linkedin.com/in/anoyer/ --- <p align="center"> &nbsp;&nbsp;<img src="https://i.ibb.co/M2t7s5N/particles-header.gif" width="100%" /> </p>
+<div align="center">
+
+<img src="assets/noyer-hero.svg" alt="Abdelrahman Noyer - Senior Software Engineer, Technical Team Lead, Senior Instructor" width="100%"/>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-anoyer.vercel.app-0B1424?style=for-the-badge&logo=vercel&logoColor=white)](https://anoyer.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anoyer/)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:e.anoyer@gmail.com)
+
+</div>
+
+---
+
+## About
+
+I'm a **Senior Software Engineer and Technical Team Lead** in **New Cairo, Egypt**. I deliver enterprise solutions on the **Microsoft Power Platform** and build full-stack products end to end: SaaS platforms, mobile apps and integrations. I also teach. As former Full-Stack Track Head at AMIT I taught **400+ students** and led an instructors team and a technical support team.
+
+<div align="center">
+
+| **12+** | **3** | **30+** | **400+** |
+|:---:|:---:|:---:|:---:|
+| Full systems delivered | Mobile apps | Professional websites | Students taught |
+
+</div>
+
+## Focus Areas
+
+| | Area | What it covers |
+|---|---|---|
+| ⚡ | **Power Platform** | Power Apps, workflow automation, enterprise internal tools |
+| 🧱 | **Full-Stack Development** | Multi-tenant SaaS, dashboards and APIs with React, .NET, Laravel, Node.js |
+| 📱 | **Mobile** | Cross-platform apps with Flutter |
+| 🔌 | **Integrations** | Payment gateways, WhatsApp API, SMTP / Mailtrap, REST APIs |
+| 🎓 | **Technical Education** | Curriculum, instructor leadership, mentoring |
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,php,laravel,dotnet,cs,flutter,dart,mysql,git,github&perline=7" alt="Tech stack"/>
+
+![Power Apps](https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
+
+</div>
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/2563EB/eanoyer" alt="eanoyer GitHub contribution chart" width="92%"/>
+
+<sub>Live data from my public GitHub activity. Much of my professional work lives in private repositories.</sub>
+
+</div>
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=eanoyer&show_icons=true&bg_color=0B1424&title_color=60A5FA&icon_color=2563EB&text_color=E5E7EB&hide_border=true&count_private=true" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eanoyer&layout=compact&bg_color=0B1424&title_color=60A5FA&text_color=E5E7EB&hide_border=true" alt="Top languages"/>
+
+</div>
+
+## Featured Projects
+
+Pinned repositories appear below this section. Case studies and live demos are on my [portfolio](https://anoyer.vercel.app/).
+
+## Let's Work Together
+
+Open to enterprise solution projects, SaaS builds, technical leadership roles and training engagements.
+
+📫 e.anoyer@gmail.com · 🌍 [anoyer.vercel.app](https://anoyer.vercel.app/) · 📍 New Cairo, Egypt
+
+<img src="assets/noyer-footer.svg" alt="Build with intention, ship with care" width="100%"/>
