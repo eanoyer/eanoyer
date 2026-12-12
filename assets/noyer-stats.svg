@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-labelledby="stt std">
+  <title id="stt">Key numbers</title>
+  <desc id="std">About 7 years leading teams of 7 to 15 people, 12+ systems, 3 mobile apps, 30+ websites, 400+ students</desc>
+  <defs>
+    <linearGradient id="stbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060B16"/><stop offset="0.6" stop-color="#0B1424"/><stop offset="1" stop-color="#10213F"/></linearGradient>
+  </defs>
+  <rect width="1200" height="140" rx="14" fill="url(#stbg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="139" rx="14" fill="none" stroke="#60A5FA" stroke-opacity="0.18"/>
+  <rect x="20" y="24" width="180" height="92" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#FBBF24" stroke-opacity="0.45"/>
+  <rect x="40" y="24" width="140" height="3" rx="1.5" fill="#FBBF24"/>
+  <text x="110.0" y="72" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#F1F5F9">~7 yrs</text>
+  <text x="110.0" y="98" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB1CD">Leading teams</text>
+  <rect x="216" y="24" width="180" height="92" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#FBBF24" stroke-opacity="0.45"/>
+  <rect x="236" y="24" width="140" height="3" rx="1.5" fill="#FBBF24"/>
+  <text x="306.0" y="72" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#F1F5F9">7–15</text>
+  <text x="306.0" y="98" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB1CD">People per team</text>
+  <rect x="412" y="24" width="180" height="92" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#60A5FA" stroke-opacity="0.45"/>
+  <rect x="432" y="24" width="140" height="3" rx="1.5" fill="#60A5FA"/>
+  <text x="502.0" y="72" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#F1F5F9">12+</text>
+  <text x="502.0" y="98" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB1CD">Full systems delivered</text>
+  <rect x="608" y="24" width="180" height="92" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#60A5FA" stroke-opacity="0.45"/>
+  <rect x="628" y="24" width="140" height="3" rx="1.5" fill="#60A5FA"/>
+  <text x="698.0" y="72" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#F1F5F9">3</text>
+  <text x="698.0" y="98" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB1CD">Mobile apps</text>
+  <rect x="804" y="24" width="180" height="92" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <rect x="824" y="24" width="140" height="3" rx="1.5" fill="#2DD4BF"/>
+  <text x="894.0" y="72" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#F1F5F9">30+</text>
+  <text x="894.0" y="98" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB1CD">Professional websites</text>
+  <rect x="1000" y="24" width="180" height="92" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <rect x="1020" y="24" width="140" height="3" rx="1.5" fill="#2DD4BF"/>
+  <text x="1090.0" y="72" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#F1F5F9">400+</text>
+  <text x="1090.0" y="98" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB1CD">Students taught</text>
+</svg>
