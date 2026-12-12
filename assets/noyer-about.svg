@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="abt abd">
+  <title id="abt">About Abdelrahman Noyer</title>
+  <desc id="abd">Technical Team Lead, currently Team Leader of AES at Andalusia; about 7 years leading technical and support teams of 7 to 15 people; 400+ students taught</desc>
+  <defs>
+    <linearGradient id="abbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060B16"/><stop offset="0.6" stop-color="#0B1424"/><stop offset="1" stop-color="#10213F"/></linearGradient>
+  </defs>
+  <rect width="1200" height="330" rx="14" fill="url(#abbg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="329" rx="14" fill="none" stroke="#60A5FA" stroke-opacity="0.18"/>
+  <rect x="36" y="36" width="5" height="116" rx="2.5" fill="#FBBF24"/>
+  <text x="60" y="52" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="3" fill="#60A5FA">ABOUT</text>
+  <text x="58" y="98" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#F1F5F9">Technical Team Lead</text>
+  <text x="60" y="126" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#93C5FD">Senior Software Engineer  ·  Senior Instructor  ·  New Cairo, Egypt</text>
+  <text x="60" y="154" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" fill="#B6C4DB">I lead enterprise Microsoft Power Platform and full-stack delivery across healthcare, ERP and fintech,</text>
+  <text x="60" y="178" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" fill="#B6C4DB">and I train the developers who build it.</text>
+  <rect x="36" y="204" width="372" height="102" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#FBBF24" stroke-opacity="0.45"/>
+  <rect x="56" y="204" width="60" height="3" rx="1.5" fill="#FBBF24"/>
+  <text x="56" y="232" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2.5" fill="#FBBF24">NOW</text>
+  <text x="56" y="260" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F1F5F9">Team Leader, AES</text>
+  <text x="56" y="282" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB1CD">Andalusia · since September 2026</text>
+  <rect x="424" y="204" width="372" height="102" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#3B82F6" stroke-opacity="0.45"/>
+  <rect x="444" y="204" width="60" height="3" rx="1.5" fill="#3B82F6"/>
+  <text x="444" y="232" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2.5" fill="#3B82F6">LEADERSHIP</text>
+  <text x="444" y="260" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F1F5F9">~7 years, teams of 7–15</text>
+  <text x="444" y="282" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB1CD">Technical and support teams, as CTO, Team Lead and</text>
+  <text x="444" y="300" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB1CD">Track Head</text>
+  <rect x="812" y="204" width="372" height="102" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <rect x="832" y="204" width="60" height="3" rx="1.5" fill="#2DD4BF"/>
+  <text x="832" y="232" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2.5" fill="#2DD4BF">TEACHING</text>
+  <text x="832" y="260" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F1F5F9">400+ students</text>
+  <text x="832" y="282" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB1CD">Track Head and Senior Instructor at Amit Learning;</text>
+  <text x="832" y="300" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB1CD">teaching since 2016</text>
+</svg>
