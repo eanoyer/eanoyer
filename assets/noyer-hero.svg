@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Abdelrahman Noyer</title>
+  <desc id="d">Senior Software Engineer, Technical Team Lead and Senior Instructor</desc>
+  <defs>
+    <linearGradient id="nh-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060B16"/>
+      <stop offset="0.55" stop-color="#0B1424"/>
+      <stop offset="1" stop-color="#12264A"/>
+    </linearGradient>
+    <linearGradient id="nh-sweep" gradientUnits="userSpaceOnUse" x1="-600" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#60A5FA" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1800 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="nh-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nh-path" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#93C5FD"/>
+    </linearGradient>
+    <radialGradient id="nh-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="nh-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#60A5FA" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="nh-blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#nh-bg)"/>
+  <rect width="1200" height="320" fill="url(#nh-grid)"/>
+  <ellipse cx="980" cy="120" rx="320" ry="200" fill="url(#nh-glow)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="6s" repeatCount="indefinite"/>
+  </ellipse>
+  <rect width="1200" height="320" fill="url(#nh-sweep)"/>
+
+  <!-- orbital geometry -->
+  <g transform="translate(960 160)" fill="none" stroke="#60A5FA">
+    <circle r="110" stroke-opacity="0.22"/>
+    <circle r="70" stroke-opacity="0.14" stroke-dasharray="3 8"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+      <circle cx="110" cy="0" r="5" fill="#93C5FD" stroke="none"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="16s" repeatCount="indefinite"/>
+      <circle cx="70" cy="0" r="3.5" fill="#2563EB" stroke="none"/>
+    </g>
+    <text x="0" y="12" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="34" fill="#BFDBFE" stroke="none" fill-opacity="0.9">&lt;/&gt;</text>
+  </g>
+
+  <!-- animated path -->
+  <path d="M0 262 C 160 262, 220 232, 330 238 S 520 282, 640 252 S 820 208, 940 236 S 1100 270, 1200 244"
+        fill="none" stroke="url(#nh-path)" stroke-width="2" stroke-linecap="round" stroke-opacity="0.85"
+        stroke-dasharray="1400" stroke-dashoffset="1400">
+    <animate attributeName="stroke-dashoffset" values="1400;0;0;1400" keyTimes="0;0.45;0.8;1" dur="10s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- text -->
+  <text x="70" y="82" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="4" fill="#60A5FA">HELLO, I'M</text>
+  <text x="68" y="150" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#F1F5F9">Abdelrahman Noyer</text>
+  <text x="70" y="192" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#BFDBFE">Senior Software Engineer  ·  Technical Team Lead  ·  Senior Instructor</text>
+  <text x="70" y="226" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="1" fill="#93A4C0">Power Platform · Full-Stack · Flutter · New Cairo, Egypt</text>
+
+  <!-- glowing underline -->
+  <g>
+    <rect x="70" y="160" width="520" height="3" rx="1.5" fill="url(#nh-line)" filter="url(#nh-blur)" opacity="0.9"/>
+    <rect x="70" y="160" width="520" height="2" rx="1" fill="url(#nh-line)">
+      <animate attributeName="width" values="0;520;520" keyTimes="0;0.3;1" dur="10s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
