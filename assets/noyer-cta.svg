@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="cat cad">
+  <title id="cat">Let's work together</title>
+  <desc id="cad">Open to enterprise solution projects, SaaS builds, technical leadership roles and training engagements</desc>
+  <defs>
+    <linearGradient id="cabg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1B3A"/><stop offset="0.55" stop-color="#0B1424"/><stop offset="1" stop-color="#12264A"/></linearGradient>
+    <radialGradient id="caglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.35"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+    <pattern id="cagrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#60A5FA" stroke-opacity="0.06"/></pattern>
+  </defs>
+  <rect width="1200" height="210" rx="16" fill="url(#cabg)"/>
+  <rect width="1200" height="210" rx="16" fill="url(#cagrid)"/>
+  <ellipse cx="1040" cy="60" rx="300" ry="170" fill="url(#caglow)"><animate attributeName="opacity" values="0.6;1;0.6" dur="6s" repeatCount="indefinite"/></ellipse>
+  <rect x="0.5" y="0.5" width="1199" height="209" rx="16" fill="none" stroke="#60A5FA" stroke-opacity="0.35"/>
+  <text x="60" y="56" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="3" fill="#60A5FA">LET'S WORK TOGETHER</text>
+  <text x="58" y="106" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#F1F5F9">Have a product or team to scale?</text>
+  <text x="60" y="140" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#B6C4DB">Open to enterprise solution projects, SaaS builds, technical leadership roles and training engagements.</text>
+  <text x="60" y="176" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#93C5FD">e.anoyer@gmail.com   ·   linkedin.com/in/anoyer   ·   anoyer.vercel.app   ·   New Cairo, Egypt</text>
+  <rect x="60" y="64" width="64" height="3" rx="1.5" fill="#FBBF24"/>
+</svg>
