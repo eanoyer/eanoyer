@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-labelledby="fpt fpd">
+  <title id="fpt">Featured projects</title>
+  <desc id="fpd">Pinned repositories appear below; case studies and live demos are on the portfolio</desc>
+  <defs>
+    <linearGradient id="fpbg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B1424"/><stop offset="1" stop-color="#12264A"/></linearGradient>
+    <linearGradient id="fpbtn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="130" rx="14" fill="url(#fpbg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="129" rx="14" fill="none" stroke="#60A5FA" stroke-opacity="0.3"/>
+  <circle cx="72" cy="65" r="32" fill="#FBBF24" fill-opacity="0.13" stroke="#FBBF24" stroke-opacity="0.5"/>
+  <g transform="translate(52 45)" fill="none" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="14" height="14" rx="3"/><rect x="23" y="3" width="14" height="14" rx="3"/><rect x="3" y="23" width="14" height="14" rx="3"/><rect x="23" y="23" width="14" height="14" rx="3"/></g>
+  <text x="124" y="54" font-family="Consolas, 'Courier New', monospace" font-size="12.5" letter-spacing="3" fill="#60A5FA">FEATURED PROJECTS</text>
+  <text x="124" y="84" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#F1F5F9">Pinned repositories below, full case studies online</text>
+  <text x="124" y="108" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#9FB1CD">Live demos and write-ups for POS, CRM, LMS, healthcare and accounting systems are on my portfolio.</text>
+  <rect x="936" y="40" width="228" height="50" rx="25" fill="url(#fpbtn)" stroke="#93C5FD" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="1020" y="71" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Explore portfolio</text>
+  <path d="M1128 65 H1146 M1139 58 L1146 65 L1139 72" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
