@@ -14,13 +14,17 @@
 
 ## About
 
-I'm a **Senior Software Engineer and Technical Team Lead** in **New Cairo, Egypt**, currently **Team Leader of AES at Andalusia**. I lead enterprise **Microsoft Power Platform** solutions and full-stack products across **healthcare, ERP and fintech**, and I train the developers who build them. I've held CTO and team-lead roles since 2017 and have taught since 2016, including as Track Head and Senior Instructor at Amit Learning, where I taught **400+ students** and led an instructors team and a technical support team.
+I'm a **Senior Software Engineer and Technical Team Lead** in **New Cairo, Egypt**, currently **Team Leader of AES at Andalusia**.
+
+For around **7 years** I've led and managed **technical and support teams of 7 to 15 people** as CTO, Team Lead and Track Head. I set priorities, guide delivery, and keep the team's work aligned with business needs and technical standards.
+
+I lead enterprise **Microsoft Power Platform** solutions and full-stack products across **healthcare, ERP and fintech**, and I train the developers who build them. I've taught since 2016, including as Track Head and Senior Instructor at Amit Learning, where I taught **400+ students** and led an instructors team and a technical support team.
 
 <div align="center">
 
-| **12+** | **3** | **30+** | **400+** |
-|:---:|:---:|:---:|:---:|
-| Full systems delivered | Mobile apps | Professional websites | Students taught |
+| **~7 yrs** | **7–15** | **12+** | **3** | **30+** | **400+** |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| Leading teams | People per team | Full systems delivered | Mobile apps | Professional websites | Students taught |
 
 </div>
 
