@@ -22,21 +22,17 @@ I lead enterprise **Microsoft Power Platform** solutions and full-stack products
 
 <div align="center">
 
-| **~7 yrs** | **7–15** | **12+** | **3** | **30+** | **400+** |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| Leading teams | People per team | Full systems delivered | Mobile apps | Professional websites | Students taught |
+<img src="assets/noyer-stats.svg" alt="Key numbers: about 7 years leading teams, 7 to 15 people per team, 12+ systems, 3 mobile apps, 30+ websites, 400+ students" width="100%"/>
 
 </div>
 
 ## Focus Areas
 
-| | Area | What it covers |
-|---|---|---|
-| ⚡ | **Power Platform** | Power Apps, workflow automation, enterprise internal tools |
-| 🧱 | **Full-Stack Development** | Multi-tenant SaaS, dashboards and APIs with React, .NET, Laravel, Node.js |
-| 📱 | **Mobile** | Cross-platform apps with Flutter |
-| 🔌 | **Integrations** | Payment gateways, WhatsApp API, SMTP / Mailtrap, REST APIs |
-| 🎓 | **Technical Education** | Curriculum, instructor leadership, mentoring |
+<div align="center">
+
+<img src="assets/noyer-focus.svg" alt="Focus areas: Power Platform, full-stack development, mobile applications, integrations, technical education, team leadership" width="100%"/>
+
+</div>
 
 ## Tech Stack
 
