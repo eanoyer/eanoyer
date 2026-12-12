@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="328" viewBox="0 0 1200 328" role="img" aria-labelledby="fat fad">
+  <title id="fat">Focus areas</title>
+  <desc id="fad">Power Platform, full-stack development, mobile, integrations, technical education and team leadership</desc>
+  <defs>
+    <linearGradient id="fabg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060B16"/><stop offset="0.6" stop-color="#0B1424"/><stop offset="1" stop-color="#10213F"/></linearGradient>
+  </defs>
+  <rect width="1200" height="328" rx="14" fill="url(#fabg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="327" rx="14" fill="none" stroke="#60A5FA" stroke-opacity="0.18"/>
+  <rect x="20" y="24" width="376" height="132" rx="14" fill="#60A5FA" fill-opacity="0.06" stroke="#FBBF24" stroke-opacity="0.4"/>
+  <circle cx="66" cy="70" r="28" fill="#FBBF24" fill-opacity="0.13" stroke="#FBBF24" stroke-opacity="0.5"/>
+  <g transform="translate(46 50)"><path d="M22 4 L10 22 H19 L17 34 L30 15 H21 Z" fill="none" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="112" y="64" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Power Platform</text>
+  <rect x="112" y="74" width="34" height="2.5" rx="1.25" fill="#FBBF24"/>
+  <text x="112" y="100" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">Power Apps, Power Automate, Power BI</text>
+  <text x="112" y="120" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">and Dataverse for enterprise</text>
+  <text x="112" y="140" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">automation</text>
+  <rect x="412" y="24" width="376" height="132" rx="14" fill="#60A5FA" fill-opacity="0.06" stroke="#3B82F6" stroke-opacity="0.4"/>
+  <circle cx="458" cy="70" r="28" fill="#3B82F6" fill-opacity="0.13" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <g transform="translate(438 50)"><path d="M14 11 L5 20 L14 29 M26 11 L35 20 L26 29 M23 8 L17 32" fill="none" stroke="#3B82F6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="504" y="64" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Full-Stack Development</text>
+  <rect x="504" y="74" width="34" height="2.5" rx="1.25" fill="#3B82F6"/>
+  <text x="504" y="100" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">Multi-tenant SaaS, dashboards and APIs</text>
+  <text x="504" y="120" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">with React, .NET, Laravel and Node.js</text>
+  <rect x="804" y="24" width="376" height="132" rx="14" fill="#60A5FA" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.4"/>
+  <circle cx="850" cy="70" r="28" fill="#2DD4BF" fill-opacity="0.13" stroke="#2DD4BF" stroke-opacity="0.5"/>
+  <g transform="translate(830 50)"><rect x="10" y="3" width="20" height="34" rx="5" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 31 H23" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="896" y="64" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Mobile Applications</text>
+  <rect x="896" y="74" width="34" height="2.5" rx="1.25" fill="#2DD4BF"/>
+  <text x="896" y="100" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">Cross-platform Flutter and Dart apps</text>
+  <text x="896" y="120" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">for healthcare, commerce and home</text>
+  <text x="896" y="140" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">services</text>
+  <rect x="20" y="172" width="376" height="132" rx="14" fill="#60A5FA" fill-opacity="0.06" stroke="#A78BFA" stroke-opacity="0.4"/>
+  <circle cx="66" cy="218" r="28" fill="#A78BFA" fill-opacity="0.13" stroke="#A78BFA" stroke-opacity="0.5"/>
+  <g transform="translate(46 198)"><circle cx="9" cy="20" r="5" fill="none" stroke="#A78BFA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="31" cy="20" r="5" fill="none" stroke="#A78BFA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 20 H26" fill="none" stroke="#A78BFA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 20 V8 M20 20 V32" fill="none" stroke="#A78BFA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.5"/></g>
+  <text x="112" y="212" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Integrations</text>
+  <rect x="112" y="222" width="34" height="2.5" rx="1.25" fill="#A78BFA"/>
+  <text x="112" y="248" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">Payment gateways, WhatsApp API, SMTP /</text>
+  <text x="112" y="268" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">Mailtrap and REST APIs</text>
+  <rect x="412" y="172" width="376" height="132" rx="14" fill="#60A5FA" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.4"/>
+  <circle cx="458" cy="218" r="28" fill="#2DD4BF" fill-opacity="0.13" stroke="#2DD4BF" stroke-opacity="0.5"/>
+  <g transform="translate(438 198)"><path d="M20 7 L36 15 L20 23 L4 15 Z" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 19.5 V28 C15 32 25 32 29 28 V19.5" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 15 V26" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="504" y="212" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Technical Education</text>
+  <rect x="504" y="222" width="34" height="2.5" rx="1.25" fill="#2DD4BF"/>
+  <text x="504" y="248" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">Curriculum design, instructor</text>
+  <text x="504" y="268" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">leadership and developer mentoring</text>
+  <text x="504" y="288" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">since 2016</text>
+  <rect x="804" y="172" width="376" height="132" rx="14" fill="#60A5FA" fill-opacity="0.06" stroke="#FBBF24" stroke-opacity="0.4"/>
+  <circle cx="850" cy="218" r="28" fill="#FBBF24" fill-opacity="0.13" stroke="#FBBF24" stroke-opacity="0.5"/>
+  <g transform="translate(830 198)"><circle cx="20" cy="9" r="4.5" fill="none" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="31" r="4.5" fill="none" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="31" r="4.5" fill="none" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 14 V21 M20 21 L9 26.5 M20 21 L31 26.5" fill="none" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="896" y="212" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Team Leadership</text>
+  <rect x="896" y="222" width="34" height="2.5" rx="1.25" fill="#FBBF24"/>
+  <text x="896" y="248" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">Technical and support teams of 7 to 15</text>
+  <text x="896" y="268" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#B6C4DB">people for around 7 years</text>
+</svg>
