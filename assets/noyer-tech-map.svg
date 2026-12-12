@@ -1,83 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="512" viewBox="0 0 1200 512" role="img" aria-labelledby="tmt tmd">
-  <title id="tmt">Technology map</title>
-  <desc id="tmd">Skills grouped by category, as listed on the portfolio</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="548" viewBox="0 0 1200 548" role="img" aria-labelledby="tst tsd">
+  <title id="tst">Tech stack</title>
+  <desc id="tsd">Power Platform, languages, frameworks and databases</desc>
   <defs>
-    <linearGradient id="tmbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060B16"/><stop offset="0.6" stop-color="#0B1424"/><stop offset="1" stop-color="#10213F"/></linearGradient>
-    <linearGradient id="tmln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563EB" stop-opacity="0"/><stop offset="0.5" stop-color="#60A5FA"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></linearGradient>
+    <linearGradient id="tsbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060B16"/><stop offset="0.6" stop-color="#0B1424"/><stop offset="1" stop-color="#10213F"/></linearGradient>
   </defs>
-  <rect width="1200" height="512" rx="14" fill="url(#tmbg)"/>
-  <rect x="0.5" y="0.5" width="1199" height="511" rx="14" fill="none" stroke="#60A5FA" stroke-opacity="0.18"/>
-  <text x="36" y="48" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#F1F5F9">Technology Map</text>
-  <text x="36" y="72" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1" fill="#93A4C0">27 TECHNOLOGIES · 4 CATEGORIES · AGILE DELIVERY</text>
-  <rect x="20" y="104" width="1160" height="74" rx="10" fill="#60A5FA" fill-opacity="0.05"/>
-  <rect x="20" y="104" width="5" height="74" rx="2.5" fill="#FBBF24"/>
-  <text x="44" y="136" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9">Languages</text>
-  <text x="44" y="158" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#FBBF24">8 listed</text>
-  <rect x="232.0" y="123" width="48.0" height="34" rx="17" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="0.0s" repeatCount="indefinite"/></rect>
-  <text x="256.0" y="145" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">PHP</text>
-  <rect x="289.0" y="123" width="56.0" height="34" rx="17" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="0.4s" repeatCount="indefinite"/></rect>
-  <text x="317.0" y="145" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Dart</text>
-  <rect x="354.0" y="123" width="104.0" height="34" rx="17" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="0.8s" repeatCount="indefinite"/></rect>
-  <text x="406.0" y="145" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">JavaScript</text>
-  <rect x="467.0" y="123" width="56.0" height="34" rx="17" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="1.2s" repeatCount="indefinite"/></rect>
-  <text x="495.0" y="145" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">.NET</text>
-  <rect x="532.0" y="123" width="40.0" height="34" rx="17" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="1.6s" repeatCount="indefinite"/></rect>
-  <text x="552.0" y="145" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">C#</text>
-  <rect x="581.0" y="123" width="48.0" height="34" rx="17" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="2.0s" repeatCount="indefinite"/></rect>
-  <text x="605.0" y="145" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">C++</text>
-  <rect x="638.0" y="123" width="56.0" height="34" rx="17" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="2.4s" repeatCount="indefinite"/></rect>
-  <text x="666.0" y="145" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Java</text>
-  <rect x="703.0" y="123" width="72.0" height="34" rx="17" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="2.8s" repeatCount="indefinite"/></rect>
-  <text x="739.0" y="145" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Kotlin</text>
-  <rect x="20" y="188" width="1160" height="74" rx="10" fill="#60A5FA" fill-opacity="0.05"/>
-  <rect x="20" y="188" width="5" height="74" rx="2.5" fill="#3B82F6"/>
-  <text x="44" y="220" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9">Frameworks</text>
-  <text x="44" y="242" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#3B82F6">7 listed</text>
-  <rect x="232.0" y="207" width="80.0" height="34" rx="17" fill="#3B82F6" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="0.0s" repeatCount="indefinite"/></rect>
-  <text x="272.0" y="229" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Laravel</text>
-  <rect x="321.0" y="207" width="64.0" height="34" rx="17" fill="#3B82F6" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="0.4s" repeatCount="indefinite"/></rect>
-  <text x="353.0" y="229" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">React</text>
-  <rect x="394.0" y="207" width="80.0" height="34" rx="17" fill="#3B82F6" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="0.8s" repeatCount="indefinite"/></rect>
-  <text x="434.0" y="229" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Node.js</text>
-  <rect x="483.0" y="207" width="80.0" height="34" rx="17" fill="#3B82F6" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="1.2s" repeatCount="indefinite"/></rect>
-  <text x="523.0" y="229" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Flutter</text>
-  <rect x="572.0" y="207" width="72.0" height="34" rx="17" fill="#3B82F6" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="1.6s" repeatCount="indefinite"/></rect>
-  <text x="608.0" y="229" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">jQuery</text>
-  <rect x="653.0" y="207" width="96.0" height="34" rx="17" fill="#3B82F6" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="2.0s" repeatCount="indefinite"/></rect>
-  <text x="701.0" y="229" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Bootstrap</text>
-  <rect x="758.0" y="207" width="80.0" height="34" rx="17" fill="#3B82F6" fill-opacity="0.14" stroke="#3B82F6" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="2.4s" repeatCount="indefinite"/></rect>
-  <text x="798.0" y="229" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Magento</text>
-  <rect x="20" y="272" width="1160" height="74" rx="10" fill="#60A5FA" fill-opacity="0.05"/>
-  <rect x="20" y="272" width="5" height="74" rx="2.5" fill="#A78BFA"/>
-  <text x="44" y="304" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9">Platforms &amp; Tools</text>
-  <text x="44" y="326" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#A78BFA">8 listed</text>
-  <rect x="232.0" y="291" width="104.0" height="34" rx="17" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="0.0s" repeatCount="indefinite"/></rect>
-  <text x="284.0" y="313" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Power Apps</text>
-  <rect x="345.0" y="291" width="136.0" height="34" rx="17" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="0.4s" repeatCount="indefinite"/></rect>
-  <text x="413.0" y="313" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Power Automate</text>
-  <rect x="490.0" y="291" width="88.0" height="34" rx="17" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="0.8s" repeatCount="indefinite"/></rect>
-  <text x="534.0" y="313" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Power BI</text>
-  <rect x="587.0" y="291" width="96.0" height="34" rx="17" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="1.2s" repeatCount="indefinite"/></rect>
-  <text x="635.0" y="313" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Dataverse</text>
-  <rect x="692.0" y="291" width="88.0" height="34" rx="17" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="1.6s" repeatCount="indefinite"/></rect>
-  <text x="736.0" y="313" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Firebase</text>
-  <rect x="789.0" y="291" width="128.0" height="34" rx="17" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="2.0s" repeatCount="indefinite"/></rect>
-  <text x="853.0" y="313" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">WordPress CMS</text>
-  <rect x="926.0" y="291" width="48.0" height="34" rx="17" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="2.4s" repeatCount="indefinite"/></rect>
-  <text x="950.0" y="313" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">IIS</text>
-  <rect x="983.0" y="291" width="112.0" height="34" rx="17" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="2.8s" repeatCount="indefinite"/></rect>
-  <text x="1039.0" y="313" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Wireframing</text>
-  <rect x="20" y="356" width="1160" height="74" rx="10" fill="#60A5FA" fill-opacity="0.05"/>
-  <rect x="20" y="356" width="5" height="74" rx="2.5" fill="#2DD4BF"/>
-  <text x="44" y="388" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9">Databases</text>
-  <text x="44" y="410" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#2DD4BF">4 listed</text>
-  <rect x="232.0" y="375" width="48.0" height="34" rx="17" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="0.0s" repeatCount="indefinite"/></rect>
-  <text x="256.0" y="397" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">SQL</text>
-  <rect x="289.0" y="375" width="64.0" height="34" rx="17" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="0.4s" repeatCount="indefinite"/></rect>
-  <text x="321.0" y="397" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">MySQL</text>
-  <rect x="362.0" y="375" width="104.0" height="34" rx="17" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="0.8s" repeatCount="indefinite"/></rect>
-  <text x="414.0" y="397" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">Oracle 11g</text>
-  <rect x="475.0" y="375" width="80.0" height="34" rx="17" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.55"><animate attributeName="fill-opacity" values="0.14;0.28;0.14" dur="6s" begin="1.2s" repeatCount="indefinite"/></rect>
-  <text x="515.0" y="397" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E5EDF9">MongoDB</text>
-  <text x="36" y="470" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7C8DAA">Source: anoyer.vercel.app (Knowledge section). Listed technologies only; no proficiency scores are implied.</text>
+  <rect width="1200" height="548" rx="14" fill="url(#tsbg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="547" rx="14" fill="none" stroke="#60A5FA" stroke-opacity="0.18"/>
+  <text x="36" y="48" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#F1F5F9">Tech Stack</text>
+  <text x="36" y="72" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1" fill="#93A4C0">POWER PLATFORM · FULL-STACK · MOBILE · AGILE DELIVERY</text>
+  <rect x="20" y="104" width="1160" height="84" rx="12" fill="#60A5FA" fill-opacity="0.08" stroke="#A78BFA" stroke-opacity="0.5"/>
+  <rect x="20" y="118" width="5" height="56" rx="2.5" fill="#A78BFA"/>
+  <text x="46" y="142" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Power Platform</text>
+  <text x="46" y="164" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1" fill="#A78BFA">CURRENT FOCUS</text>
+  <rect x="250" y="120" width="166" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#A78BFA" stroke-opacity="0.5"/>
+  <rect x="258" y="126" width="40" height="40" rx="9" fill="#A78BFA" fill-opacity="0.2" stroke="#A78BFA" stroke-opacity="0.6"/>
+  <text x="278" y="152" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#A78BFA">PA</text>
+  <text x="308" y="152" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">Power Apps</text>
+  <rect x="428" y="120" width="201.2" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#A78BFA" stroke-opacity="0.5"/>
+  <rect x="436" y="126" width="40" height="40" rx="9" fill="#A78BFA" fill-opacity="0.2" stroke="#A78BFA" stroke-opacity="0.6"/>
+  <text x="456" y="152" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#A78BFA">PX</text>
+  <text x="486" y="152" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">Power Automate</text>
+  <rect x="641.2" y="120" width="148.4" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#A78BFA" stroke-opacity="0.5"/>
+  <rect x="649.2" y="126" width="40" height="40" rx="9" fill="#A78BFA" fill-opacity="0.2" stroke="#A78BFA" stroke-opacity="0.6"/>
+  <text x="669.2" y="152" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#A78BFA">BI</text>
+  <text x="699.2" y="152" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">Power BI</text>
+  <rect x="801.6" y="120" width="157.2" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#A78BFA" stroke-opacity="0.5"/>
+  <rect x="809.6" y="126" width="40" height="40" rx="9" fill="#A78BFA" fill-opacity="0.2" stroke="#A78BFA" stroke-opacity="0.6"/>
+  <text x="829.6" y="152" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#A78BFA">DV</text>
+  <text x="859.6" y="152" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">Dataverse</text>
+  <rect x="20" y="200" width="1160" height="84" rx="12" fill="#60A5FA" fill-opacity="0.05" stroke="#FBBF24" stroke-opacity="0.22"/>
+  <rect x="20" y="214" width="5" height="56" rx="2.5" fill="#FBBF24"/>
+  <text x="46" y="238" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Languages</text>
+  <text x="46" y="260" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1" fill="#FBBF24">BACK END AND MOBILE</text>
+  <rect x="250" y="216" width="95.6" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#FBBF24" stroke-opacity="0.5"/>
+  <rect x="258" y="222" width="40" height="40" rx="9" fill="#FBBF24" fill-opacity="0.2" stroke="#FBBF24" stroke-opacity="0.6"/>
+  <text x="278" y="248" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FBBF24">C#</text>
+  <text x="308" y="248" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">C#</text>
+  <rect x="357.6" y="216" width="113.2" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#FBBF24" stroke-opacity="0.5"/>
+  <rect x="365.6" y="222" width="40" height="40" rx="9" fill="#FBBF24" fill-opacity="0.2" stroke="#FBBF24" stroke-opacity="0.6"/>
+  <text x="385.6" y="248" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FBBF24">.N</text>
+  <text x="415.6" y="248" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">.NET</text>
+  <rect x="482.8" y="216" width="166" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#FBBF24" stroke-opacity="0.5"/>
+  <rect x="490.8" y="222" width="40" height="40" rx="9" fill="#FBBF24" fill-opacity="0.2" stroke="#FBBF24" stroke-opacity="0.6"/>
+  <text x="510.8" y="248" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FBBF24">JS</text>
+  <text x="540.8" y="248" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">JavaScript</text>
+  <rect x="660.8" y="216" width="104.4" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#FBBF24" stroke-opacity="0.5"/>
+  <rect x="668.8" y="222" width="40" height="40" rx="9" fill="#FBBF24" fill-opacity="0.2" stroke="#FBBF24" stroke-opacity="0.6"/>
+  <text x="688.8" y="248" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FBBF24">PH</text>
+  <text x="718.8" y="248" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">PHP</text>
+  <rect x="777.1999999999999" y="216" width="113.2" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#FBBF24" stroke-opacity="0.5"/>
+  <rect x="785.1999999999999" y="222" width="40" height="40" rx="9" fill="#FBBF24" fill-opacity="0.2" stroke="#FBBF24" stroke-opacity="0.6"/>
+  <text x="805.1999999999999" y="248" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FBBF24">Da</text>
+  <text x="835.1999999999999" y="248" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">Dart</text>
+  <rect x="20" y="296" width="1160" height="84" rx="12" fill="#60A5FA" fill-opacity="0.05" stroke="#3B82F6" stroke-opacity="0.22"/>
+  <rect x="20" y="310" width="5" height="56" rx="2.5" fill="#3B82F6"/>
+  <text x="46" y="334" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Frameworks</text>
+  <text x="46" y="356" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1" fill="#3B82F6">WEB AND MOBILE</text>
+  <rect x="250" y="312" width="122" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <rect x="258" y="318" width="40" height="40" rx="9" fill="#3B82F6" fill-opacity="0.2" stroke="#3B82F6" stroke-opacity="0.6"/>
+  <text x="278" y="344" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#3B82F6">Re</text>
+  <text x="308" y="344" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">React</text>
+  <rect x="384" y="312" width="139.6" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <rect x="392" y="318" width="40" height="40" rx="9" fill="#3B82F6" fill-opacity="0.2" stroke="#3B82F6" stroke-opacity="0.6"/>
+  <text x="412" y="344" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#3B82F6">No</text>
+  <text x="442" y="344" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">Node.js</text>
+  <rect x="535.6" y="312" width="139.6" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <rect x="543.6" y="318" width="40" height="40" rx="9" fill="#3B82F6" fill-opacity="0.2" stroke="#3B82F6" stroke-opacity="0.6"/>
+  <text x="563.6" y="344" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#3B82F6">La</text>
+  <text x="593.6" y="344" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">Laravel</text>
+  <rect x="687.2" y="312" width="139.6" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <rect x="695.2" y="318" width="40" height="40" rx="9" fill="#3B82F6" fill-opacity="0.2" stroke="#3B82F6" stroke-opacity="0.6"/>
+  <text x="715.2" y="344" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#3B82F6">Fl</text>
+  <text x="745.2" y="344" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">Flutter</text>
+  <rect x="20" y="392" width="1160" height="84" rx="12" fill="#60A5FA" fill-opacity="0.05" stroke="#2DD4BF" stroke-opacity="0.22"/>
+  <rect x="20" y="406" width="5" height="56" rx="2.5" fill="#2DD4BF"/>
+  <text x="46" y="430" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Databases</text>
+  <text x="46" y="452" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1" fill="#2DD4BF">DATA LAYER</text>
+  <rect x="250" y="408" width="104.4" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#2DD4BF" stroke-opacity="0.5"/>
+  <rect x="258" y="414" width="40" height="40" rx="9" fill="#2DD4BF" fill-opacity="0.2" stroke="#2DD4BF" stroke-opacity="0.6"/>
+  <text x="278" y="440" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#2DD4BF">SQ</text>
+  <text x="308" y="440" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">SQL</text>
+  <rect x="366.4" y="408" width="122" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#2DD4BF" stroke-opacity="0.5"/>
+  <rect x="374.4" y="414" width="40" height="40" rx="9" fill="#2DD4BF" fill-opacity="0.2" stroke="#2DD4BF" stroke-opacity="0.6"/>
+  <text x="394.4" y="440" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#2DD4BF">My</text>
+  <text x="424.4" y="440" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">MySQL</text>
+  <rect x="500.4" y="408" width="139.6" height="52" rx="12" fill="#0B1424" fill-opacity="0.85" stroke="#2DD4BF" stroke-opacity="0.5"/>
+  <rect x="508.4" y="414" width="40" height="40" rx="9" fill="#2DD4BF" fill-opacity="0.2" stroke="#2DD4BF" stroke-opacity="0.6"/>
+  <text x="528.4" y="440" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#2DD4BF">Mo</text>
+  <text x="558.4" y="440" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E5EDF9">MongoDB</text>
+  <text x="36" y="510" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7C8DAA">Source: anoyer.vercel.app. Core technologies only; the full list is on the portfolio.</text>
 </svg>
