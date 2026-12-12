@@ -1,61 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="474" viewBox="0 0 1200 474" role="img" aria-labelledby="swt swd">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="362" viewBox="0 0 1200 362" role="img" aria-labelledby="swt swd">
   <title id="swt">Selected works</title>
-  <desc id="swd">Twelve selected projects from the portfolio</desc>
+  <desc id="swd">Six selected projects from the portfolio</desc>
   <defs>
     <linearGradient id="swbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060B16"/><stop offset="0.6" stop-color="#0B1424"/><stop offset="1" stop-color="#10213F"/></linearGradient>
-    <linearGradient id="swln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563EB" stop-opacity="0"/><stop offset="0.5" stop-color="#60A5FA"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></linearGradient>
   </defs>
-  <rect width="1200" height="474" rx="14" fill="url(#swbg)"/>
-  <rect x="0.5" y="0.5" width="1199" height="473" rx="14" fill="none" stroke="#60A5FA" stroke-opacity="0.18"/>
+  <rect width="1200" height="362" rx="14" fill="url(#swbg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="361" rx="14" fill="none" stroke="#60A5FA" stroke-opacity="0.18"/>
   <text x="36" y="48" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#F1F5F9">Selected Works</text>
-  <text x="36" y="72" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1" fill="#93A4C0">POS · CRM · BOOKING · E-COMMERCE · LMS · HEALTHCARE · ACCOUNTING</text>
-  <rect x="36" y="104" width="276" height="86" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#FBBF24" stroke-opacity="0.45"/>
-  <rect x="36" y="120" width="4" height="54" rx="2" fill="#FBBF24"/>
-  <text x="58" y="141" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">POS App</text>
-  <text x="58" y="165" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#FBBF24">POS · Web · Retail</text>
-  <rect x="328" y="104" width="276" height="86" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#3B82F6" stroke-opacity="0.45"/>
-  <rect x="328" y="120" width="4" height="54" rx="2" fill="#3B82F6"/>
-  <text x="350" y="141" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">Real Estate CRM</text>
-  <text x="350" y="165" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#3B82F6">CRM · Real Estate · Web</text>
-  <rect x="620" y="104" width="276" height="86" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.45"/>
-  <rect x="620" y="120" width="4" height="54" rx="2" fill="#2DD4BF"/>
-  <text x="642" y="141" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">Hotel Booking</text>
-  <text x="642" y="165" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#2DD4BF">Booking · Hotels · Web</text>
-  <rect x="912" y="104" width="276" height="86" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#A78BFA" stroke-opacity="0.45"/>
-  <rect x="912" y="120" width="4" height="54" rx="2" fill="#A78BFA"/>
-  <text x="934" y="141" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">Home Services Booking</text>
-  <text x="934" y="165" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#A78BFA">Booking · Services · Mobile</text>
-  <rect x="36" y="204" width="276" height="86" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#FBBF24" stroke-opacity="0.45"/>
-  <rect x="36" y="220" width="4" height="54" rx="2" fill="#FBBF24"/>
-  <text x="58" y="241" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">E-commerce Web &amp; Mobile</text>
-  <text x="58" y="265" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#FBBF24">E-commerce · Web · Mobile</text>
-  <rect x="328" y="204" width="276" height="86" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#3B82F6" stroke-opacity="0.45"/>
-  <rect x="328" y="220" width="4" height="54" rx="2" fill="#3B82F6"/>
-  <text x="350" y="241" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">Event Services Marketplace</text>
-  <text x="350" y="265" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#3B82F6">Marketplace · Events · Web</text>
-  <rect x="620" y="204" width="276" height="86" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.45"/>
-  <rect x="620" y="220" width="4" height="54" rx="2" fill="#2DD4BF"/>
-  <text x="642" y="241" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">Multitenant LMS</text>
-  <text x="642" y="265" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#2DD4BF">LMS · Multitenant · Education</text>
-  <rect x="912" y="204" width="276" height="86" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#A78BFA" stroke-opacity="0.45"/>
-  <rect x="912" y="220" width="4" height="54" rx="2" fill="#A78BFA"/>
-  <text x="934" y="241" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">Pharmacy Management</text>
-  <text x="934" y="265" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#A78BFA">Healthcare · Pharmacy · System</text>
-  <rect x="36" y="304" width="276" height="86" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#FBBF24" stroke-opacity="0.45"/>
-  <rect x="36" y="320" width="4" height="54" rx="2" fill="#FBBF24"/>
-  <text x="58" y="341" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">Accounting Office System</text>
-  <text x="58" y="365" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#FBBF24">Accounting · Office · System</text>
-  <rect x="328" y="304" width="276" height="86" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#3B82F6" stroke-opacity="0.45"/>
-  <rect x="328" y="320" width="4" height="54" rx="2" fill="#3B82F6"/>
-  <text x="350" y="341" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">Company Websites</text>
-  <text x="350" y="365" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#3B82F6">Web · CMS · 30+ sites</text>
-  <rect x="620" y="304" width="276" height="86" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.45"/>
-  <rect x="620" y="320" width="4" height="54" rx="2" fill="#2DD4BF"/>
-  <text x="642" y="341" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">Course Booking &amp; Payment</text>
-  <text x="642" y="365" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#2DD4BF">Courses · Booking · Payments</text>
-  <rect x="912" y="304" width="276" height="86" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#A78BFA" stroke-opacity="0.45"/>
-  <rect x="912" y="320" width="4" height="54" rx="2" fill="#A78BFA"/>
-  <text x="934" y="341" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">Time Sheet</text>
-  <text x="934" y="365" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#A78BFA">Time Sheet · HR · Web</text>
-  <text x="36" y="426" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7C8DAA">Source: anoyer.vercel.app (Selected Works). Full case studies and live demos are on the portfolio.</text>
+  <text x="36" y="72" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1" fill="#93A4C0">HEALTHCARE · ERP · EDUCATION · CRM · COMMERCE</text>
+  <rect x="20" y="104" width="376" height="90" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#A78BFA" stroke-opacity="0.45"/>
+  <rect x="20" y="122" width="4" height="54" rx="2" fill="#A78BFA"/>
+  <text x="46" y="144" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Pharmacy Management</text>
+  <text x="46" y="169" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#A78BFA">Healthcare · Pharmacy · System</text>
+  <rect x="412" y="104" width="376" height="90" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#FBBF24" stroke-opacity="0.45"/>
+  <rect x="412" y="122" width="4" height="54" rx="2" fill="#FBBF24"/>
+  <text x="438" y="144" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Accounting Office System</text>
+  <text x="438" y="169" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#FBBF24">Accounting · Office · System</text>
+  <rect x="804" y="104" width="376" height="90" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <rect x="804" y="122" width="4" height="54" rx="2" fill="#2DD4BF"/>
+  <text x="830" y="144" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Multitenant LMS</text>
+  <text x="830" y="169" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#2DD4BF">LMS · Multitenant · Education</text>
+  <rect x="20" y="210" width="376" height="90" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#3B82F6" stroke-opacity="0.45"/>
+  <rect x="20" y="228" width="4" height="54" rx="2" fill="#3B82F6"/>
+  <text x="46" y="250" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Real Estate CRM</text>
+  <text x="46" y="275" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#3B82F6">CRM · Real Estate · Web</text>
+  <rect x="412" y="210" width="376" height="90" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#FBBF24" stroke-opacity="0.45"/>
+  <rect x="412" y="228" width="4" height="54" rx="2" fill="#FBBF24"/>
+  <text x="438" y="250" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">POS App</text>
+  <text x="438" y="275" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#FBBF24">POS · Web · Retail</text>
+  <rect x="804" y="210" width="376" height="90" rx="12" fill="#60A5FA" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <rect x="804" y="228" width="4" height="54" rx="2" fill="#2DD4BF"/>
+  <text x="830" y="250" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">E-commerce Web &amp; Mobile</text>
+  <text x="830" y="275" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#2DD4BF">E-commerce · Web · Mobile</text>
+  <text x="36" y="330" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7C8DAA">Six of 12 projects on anoyer.vercel.app. POS, CRM, booking, marketplace, LMS, pharmacy, accounting and 30+ company websites in total.</text>
 </svg>
