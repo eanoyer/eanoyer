@@ -1,28 +1,24 @@
 <div align="center">
 
-<img src="assets/noyer-hero.svg" alt="Abdelrahman Noyer - Senior Software Engineer, Technical Team Lead, Senior Instructor" width="100%"/>
+<img src="assets/noyer-hero.svg" alt="Abdelrahman Noyer - Technical Team Lead, Senior Software Engineer, Senior Instructor" width="100%"/>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-anoyer.vercel.app-0B1424?style=for-the-badge&logo=vercel&logoColor=white)](https://anoyer.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anoyer/)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:e.anoyer@gmail.com)
+<a href="https://anoyer.vercel.app/"><img src="assets/btn-portfolio.svg" alt="Portfolio: anoyer.vercel.app" width="32%"/></a>
+<a href="https://www.linkedin.com/in/anoyer/"><img src="assets/btn-linkedin.svg" alt="Connect on LinkedIn" width="32%"/></a>
+<a href="mailto:e.anoyer@gmail.com"><img src="assets/btn-email.svg" alt="Email e.anoyer@gmail.com" width="32%"/></a>
 
 </div>
 
----
-
 ## About
-
-I'm a **Senior Software Engineer and Technical Team Lead** in **New Cairo, Egypt**, currently **Team Leader of AES at Andalusia**.
-
-For around **7 years** I've led and managed **technical and support teams of 7 to 15 people** as CTO, Team Lead and Track Head. I set priorities, guide delivery, and keep the team's work aligned with business needs and technical standards.
-
-I lead enterprise **Microsoft Power Platform** solutions and full-stack products across **healthcare, ERP and fintech**, and I train the developers who build them. I've taught since 2016, including as Track Head and Senior Instructor at Amit Learning, where I taught **400+ students** and led an instructors team and a technical support team.
 
 <div align="center">
 
-<img src="assets/noyer-stats.svg" alt="Key numbers: about 7 years leading teams, 7 to 15 people per team, 12+ systems, 3 mobile apps, 30+ websites, 400+ students" width="100%"/>
+<img src="assets/noyer-about.svg" alt="Technical Team Lead in New Cairo, Egypt. Team Leader of AES at Andalusia. Leading teams of 7 to 15 for about 7 years. Enterprise Power Platform and full-stack products across healthcare, ERP and fintech. Teaching since 2016, 400+ students." width="100%"/>
+
+<br/>
+
+<img src="assets/noyer-stats.svg" alt="About 7 years leading teams of 7 to 15 people; 12+ systems; 3 mobile apps; 30+ websites; 400+ students taught" width="100%"/>
 
 </div>
 
@@ -30,7 +26,7 @@ I lead enterprise **Microsoft Power Platform** solutions and full-stack products
 
 <div align="center">
 
-<img src="assets/noyer-focus.svg" alt="Focus areas: Power Platform, full-stack development, mobile applications, integrations, technical education, team leadership" width="100%"/>
+<img src="assets/noyer-focus.svg" alt="Focus areas: Power Platform, full-stack development, mobile, integrations, technical education, team leadership" width="100%"/>
 
 </div>
 
@@ -38,26 +34,15 @@ I lead enterprise **Microsoft Power Platform** solutions and full-stack products
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,php,laravel,dotnet,cs,flutter,dart,mysql,git,github&perline=7" alt="Tech stack"/>
-
-![Power Apps](https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
+<img src="assets/noyer-tech-map.svg" alt="Tech stack: Power Apps, Power Automate, Power BI, Dataverse, C#, .NET, JavaScript, PHP, Dart, React, Node.js, Laravel, Flutter, SQL, MySQL, MongoDB" width="100%"/>
 
 </div>
 
-## Career Timeline
+## Recent Experience
 
 <div align="center">
 
-<img src="assets/noyer-career-timeline.svg" alt="Career timeline from 2016 to present: junior .NET developer, team lead, CTO, track head, Power Platform engineer, team leader" width="100%"/>
-
-</div>
-
-## Technology Map
-
-<div align="center">
-
-<img src="assets/noyer-tech-map.svg" alt="Technology map: languages, frameworks, platforms and databases" width="100%"/>
+<img src="assets/noyer-career-timeline.svg" alt="Recent experience 2022 to present: CTO at Semi-Code, Matrix Clouds, Amit Learning, AHBS, Team Leader at AES" width="100%"/>
 
 </div>
 
@@ -65,7 +50,7 @@ I lead enterprise **Microsoft Power Platform** solutions and full-stack products
 
 <div align="center">
 
-<img src="assets/noyer-selected-works.svg" alt="Selected works: POS, CRM, booking, e-commerce, LMS, pharmacy, accounting and more" width="100%"/>
+<img src="assets/noyer-selected-works.svg" alt="Selected works: pharmacy, accounting, LMS, real estate CRM, POS, e-commerce" width="100%"/>
 
 </div>
 
@@ -86,14 +71,26 @@ I lead enterprise **Microsoft Power Platform** solutions and full-stack products
 
 </div>
 
-## Featured Projects
+<div align="center">
 
-Pinned repositories appear below this section. Case studies and live demos are on my [portfolio](https://anoyer.vercel.app/).
+<a href="https://anoyer.vercel.app/"><img src="assets/noyer-featured.svg" alt="Featured projects: pinned repositories below, full case studies on the portfolio" width="100%"/></a>
 
-## Let's Work Together
+</div>
 
-Open to enterprise solution projects, SaaS builds, technical leadership roles and training engagements.
+<div align="center">
 
-📫 e.anoyer@gmail.com · 🌍 [anoyer.vercel.app](https://anoyer.vercel.app/) · 📍 New Cairo, Egypt
+<br/>
+
+<img src="assets/noyer-cta.svg" alt="Let's work together. Open to enterprise solution projects, SaaS builds, technical leadership roles and training engagements." width="100%"/>
+
+<br/>
+
+<a href="https://anoyer.vercel.app/"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="32%"/></a>
+<a href="https://www.linkedin.com/in/anoyer/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="32%"/></a>
+<a href="mailto:e.anoyer@gmail.com"><img src="assets/btn-email.svg" alt="Email" width="32%"/></a>
+
+<br/><br/>
 
 <img src="assets/noyer-footer.svg" alt="Build with intention, ship with care" width="100%"/>
+
+</div>
