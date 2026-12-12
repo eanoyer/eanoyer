@@ -14,7 +14,7 @@
 
 ## About
 
-I'm a **Senior Software Engineer and Technical Team Lead** in **New Cairo, Egypt**. I deliver enterprise solutions on the **Microsoft Power Platform** and build full-stack products end to end: SaaS platforms, mobile apps and integrations. I also teach. As former Full-Stack Track Head at AMIT I taught **400+ students** and led an instructors team and a technical support team.
+I'm a **Senior Software Engineer and Technical Team Lead** in **New Cairo, Egypt**, currently **Team Leader of AES at Andalusia**. I lead enterprise **Microsoft Power Platform** solutions and full-stack products across **healthcare, ERP and fintech**, and I train the developers who build them. I've held CTO and team-lead roles since 2017 and have taught since 2016, including as Track Head and Senior Instructor at Amit Learning, where I taught **400+ students** and led an instructors team and a technical support team.
 
 <div align="center">
 
@@ -42,6 +42,30 @@ I'm a **Senior Software Engineer and Technical Team Lead** in **New Cairo, Egypt
 
 ![Power Apps](https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
+
+</div>
+
+## Career Timeline
+
+<div align="center">
+
+<img src="assets/noyer-career-timeline.svg" alt="Career timeline from 2016 to present: junior .NET developer, team lead, CTO, track head, Power Platform engineer, team leader" width="100%"/>
+
+</div>
+
+## Technology Map
+
+<div align="center">
+
+<img src="assets/noyer-tech-map.svg" alt="Technology map: languages, frameworks, platforms and databases" width="100%"/>
+
+</div>
+
+## Selected Works
+
+<div align="center">
+
+<img src="assets/noyer-selected-works.svg" alt="Selected works: POS, CRM, booking, e-commerce, LMS, pharmacy, accounting and more" width="100%"/>
 
 </div>
 
