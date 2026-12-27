@@ -66,13 +66,6 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=eanoyer&show_icons=true&bg_color=0B1424&title_color=60A5FA&icon_color=2563EB&text_color=E5E7EB&hide_border=true&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eanoyer&layout=compact&bg_color=0B1424&title_color=60A5FA&text_color=E5E7EB&hide_border=true" alt="Top languages"/>
-
-</div>
-
-<div align="center">
-
 <a href="https://anoyer.vercel.app/"><img src="assets/noyer-featured.svg" alt="Featured projects: pinned repositories below, full case studies on the portfolio" width="100%"/></a>
 
 </div>
